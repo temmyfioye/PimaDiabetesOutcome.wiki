@@ -12,5 +12,7 @@ The provided dependence plot of the Glucose variable below confirms a positive r
 
 The positive relationship between the Glucose variable and feature importance suggests that higher values of Glucose have a stronger impact on the predictions made by the model. This implies that the Glucose level plays a significant role in determining the target variable and is an influential factor in the overall performance of the model.
 
-When interpreting the predictions or analyzing the dataset, paying close attention to the Glucose variable can provide valuable insights and contribute to more accurate and reliable results.
-Overall, this project demonstrates my expertise in utilizing MS Azure Automated ML, evaluating algorithm performance, and effectively interpreting and visualizing model outputs.
+When interpreting the predictions or analyzing the dataset, paying close attention to the Glucose variable can provide valuable insights and contribute to more accurate and reliable results. Overall, this project demonstrates my expertise in utilizing MS Azure Automated ML, evaluating algorithm performance, and effectively interpreting and visualizing model outputs.
+
+Lastly, it is important that domain knowledge is considered and sought before making conclusions.
+
